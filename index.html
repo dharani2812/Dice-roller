@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>DICE ROLLER</h1>
+        <h2>No Of Dice Roller</h2>
+        <div class="controls">
+            <input type="number" id="num-dice" value="5" min="1" max="20">
+            <button id="roll-btn">Roll Dice</button>
+        </div>
+        <p id="dice-text">dice: 3, 1, 2, 5, 3</p>
+        <div id="dice-icons" class="dice-icons">
+            <!-- These are injected by JS on load to match the initial image state -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e3dce3;
+    /* light purplish grey */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #d1b6c7;
+    /* mauve background */
+    width: 650px;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #111;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 35px;
+    color: #111;
+    font-weight: 600;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+#num-dice {
+    width: 80px;
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    background-color: #e8e8e8;
+    color: #333;
+    font-size: 15px;
+}
+
+#num-dice:focus {
+    outline: none;
+    border-color: #999;
+}
+
+#roll-btn {
+    padding: 6px 16px;
+    background-color: #fff;
+    border: 1px solid #999;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#roll-btn:hover {
+    background-color: #f5f5f5;
+}
+
+#dice-text {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.dice-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.dice {
+    width: 48px;
+    height: 48px;
+    background-color: #fff;
+    border: 1px solid #666;
+    border-radius: 6px;
+    display: grid;
+    grid-template-areas:
+        "tl tc tr"
+        "ml mc mr"
+        "bl bc br";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    padding: 4px;
+}
+
+.dot {
+    width: 9px;
+    height: 9px;
+    background-color: #000;
+    border-radius: 50%;
+    align-self: center;
+    justify-self: center;
+}
